@@ -1,1 +1,0 @@
-Welcome to the FLO-2DMapCrafter wiki!  This wiki contains the map making documentation
