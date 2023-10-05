@@ -1,0 +1,1 @@
+Creates maps specifically focused on mudflow simulations, illustrating areas prone to mudflow events based on FLO-2D outputs.
