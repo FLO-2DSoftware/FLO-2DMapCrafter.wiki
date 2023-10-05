@@ -1,0 +1,1 @@
+Generates flood maps integrating two-phase simulation data, offering a description of flooding scenarios for enhanced analysis.
