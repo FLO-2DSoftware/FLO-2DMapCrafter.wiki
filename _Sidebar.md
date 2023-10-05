@@ -1,3 +1,3 @@
-# FLO-2D MapCrafter Overview
+# Overview
 # Mapping Tools
 # Layouts
