@@ -6,9 +6,15 @@ FLO-2D MapCrafter has the possibility to automatize the creation of QGIS maps by
 
 ### Map Title
 
+Write the title of your map. Ex: "FLO-2D Flood mudflow extent area"
+
 ### Map Description
 
+Write a description of your map. Ex: "The Mudflow Extent Map provides a detailed visualization of areas susceptible to mudflow events based on FLO-2D simulations. This map highlights the extent of potential mudflow occurrences, offering valuable insights for risk assessment and mitigation strategies."
+
 ### Select Layer Extent
+
+Select the extent of the layer that will be used for mapping. It is recommended to select the Computational Domain but any layer can be selected. 
 
 ## Map Layouts
 
