@@ -80,4 +80,16 @@ $\qquad$ VELCHFINAL.OUT: Final channel flow velocities
 
 ## Structures
 
+### Levee Deficit
+
+$\qquad$ LEVEEDEFIC.OUT: Levee freeboard deficit
+
 ## Hydraulic
+
+### Specific Energy
+
+$\qquad$ SPECENERGY.OUT: Maximum specific energy (ft or m) for a floodplain grid element
+
+### Static Pressure
+
+$\qquad$ STATICPRESS.OUT: Spatially variable static force per linear foot for each floodplain element
