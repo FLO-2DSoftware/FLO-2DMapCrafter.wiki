@@ -19,11 +19,12 @@ $\qquad$ VELFP.OUT:
 **Maximum Velocity Vectors:**
 
 $\qquad$ VELFP.OUT: Maximum floodplain flow velocity
+
 $\qquad$ VELDIREC.OUT: Flow maximum velocity direction
 
 **Maximum WSE:**
 
-$\qquad$ MAXWSELEV.OUT: Grid element number, x-coordinate, y-coordinate, and the maximum water surface elevation of either the floodplain or channel
+$\qquad$ MAXWSELEV.OUT: Maximum water surface elevation of either the floodplain or channel
 
 **Final Depth:**
 
@@ -36,6 +37,7 @@ $\qquad$ FINALVEL.OUT: Flow velocity at the end of the simulation
 **Final Velocity Vectors:**
 
 $\qquad$ FINALVEL.OUT: Flow velocity at the end of the simulation
+
 $\qquad$ FINALDIR.OUT: Flow final velocity direction at the end of the simulation
 
 ## Derived
