@@ -17,3 +17,47 @@ $\qquad$ H4: Unsafe for vehicles and people
 $\qquad$ H5: Unsafe for vehicles and people. All buildings vulnerable to structural damage. Some less robust buildings subject to failure
 
 $\qquad$ H6: Unsafe for vehicles and people. All building types considered vulnerable to failure
+
+## US Bureau of Reclamation
+
+This hazard map is based on the Downstream Hazard Classification Guidelines. 
+
+### Houses Hazard Map
+
+$\qquad$ 
+
+$\qquad$ 
+
+$\qquad$ 
+
+### Mobile H. Hazard Map
+
+$\qquad$ 
+
+$\qquad$ 
+
+$\qquad$ 
+
+### Vehicle Hazard Map
+
+$\qquad$ 
+
+$\qquad$ 
+
+$\qquad$ 
+
+### Adults Hazard Map
+
+$\qquad$ HIGH DANGER ZONE: Almost any size adult is in danger from flood water
+
+$\qquad$ JUDGMENT ZONE: Danger level is based upon engineering judgment
+
+$\qquad$ LOW DANGER ZONE: Almost any size adult is not seriously threatened by flood water
+
+### Children Hazard Map
+
+$\qquad$ HIGH DANGER ZONE: Almost any size child is in danger from flood water
+
+$\qquad$ JUDGMENT ZONE: Danger level is based upon engineering judgment
+
+$\qquad$ LOW DANGER ZONE: Almost any size child (excluding infants) is not seriously threatened by flood water
