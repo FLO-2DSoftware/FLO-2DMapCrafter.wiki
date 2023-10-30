@@ -92,6 +92,22 @@ $\qquad$ VELCHFINAL.OUT: Final channel flow velocities
 
 $\qquad$ LEVEEDEFIC.OUT: Levee freeboard deficit
 
+## Mudflow
+
+## Sediment
+
+### Maximum Deposition
+
+$\qquad$ SEDFP.OUT: Maximum deposition (ft or m)
+
+### Maximum Scour
+
+$\qquad$ SEDFP.OUT: Maximum scour (ft or m)
+
+### Final Bed Difference
+
+$\qquad$ SEDFP.OUT: Final bed elevation difference (ft or m)
+
 ## Hydraulic
 
 ### Specific Energy
