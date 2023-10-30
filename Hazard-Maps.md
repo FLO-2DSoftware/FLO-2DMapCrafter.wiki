@@ -24,27 +24,27 @@ This hazard map is based on the Downstream Hazard Classification Guidelines.
 
 ### Houses Hazard Map
 
-$\qquad$ 
+$\qquad$ HIGH DANGER ZONE: Occupants of most houses are in danger from flood water
 
-$\qquad$ 
+$\qquad$ JUDGMENT ZONE: Danger level is based upon engineering judgment
 
-$\qquad$ 
+$\qquad$ LOW DANGER ZONE: Occupants of most houses are not seriously in danger from flood water
 
 ### Mobile H. Hazard Map
 
-$\qquad$ 
+$\qquad$ HIGH DANGER ZONE: Occupants of almost any size mobile home are in danger from flood water 
 
-$\qquad$ 
+$\qquad$ JUDGMENT ZONE: Danger level is based upon engineering judgment 
 
-$\qquad$ 
+$\qquad$ LOW DANGER ZONE: Occupants of almost any size mobile home are not seriously in danger from flood water
 
 ### Vehicle Hazard Map
 
-$\qquad$ 
+$\qquad$ HIGH DANGER ZONE: Occupants of almost any size passenger vehicle are in danger from flood water
 
-$\qquad$ 
+$\qquad$ JUDGMENT ZONE: Danger level is based upon engineering judgment
 
-$\qquad$ 
+$\qquad$ LOW DANGER ZONE: Occupants of almost any size passenger vehicle are not seriously in danger from flood water
 
 ### Adults Hazard Map
 
