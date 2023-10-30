@@ -2,6 +2,10 @@ Generates detailed flood maps based on single-phase simulation results from FLO-
 
 ## Site Characteristics
 
+**Ground elevation:**
+
+$\qquad$ TOPO.DAT - Grid element, x- and y-coordinates, and their elevations_
+
 ## Basic
 
 ## Derived
