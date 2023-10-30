@@ -8,11 +8,11 @@ $\qquad$ TOPO.DAT - Grid element, x- and y-coordinates, and their elevations
 
 ## Basic
 
-### Maximum Depth
+### Maximum Flood Depth
 
 $\qquad$ DEPTH.OUT: Maximum combined channel/floodplain flow depths
 
-### Maximum Velocity Vectors
+### Maximum Flood Velocity Vectors
 
 $\qquad$ VELFP.OUT: Maximum floodplain flow velocity
 
@@ -22,25 +22,25 @@ $\qquad$ VELDIREC.OUT: Flow maximum velocity direction
 
 $\qquad$ CVFPMAX.OUT: Floodplain fluid maximum sediment concentration by volume
 
-### Maximum Velocity
+### Maximum Flood Velocity
 
-$\qquad$ VELFP.OUT
+$\qquad$ VELFP.OUT: Maximum floodplain flow velocity
 
 ### Maximum Combined Depth
 
 $\qquad$ DEPTHMAX_2PHASE_COMBINED.OUT: Maximum flow depth of the combined two phase fluid and mudflows depth (added together)
 
-### Final Depth
+### Final Flood Depth
 
 $\qquad$ FINALDEP.OUT: Final floodplain flow depths
 
-### Final Velocity Vectors
+### Final Flood Velocity Vectors
 
 $\qquad$ FINALVEL.OUT: Flow velocity at the end of the simulation
 
 $\qquad$ FINALDIR.OUT: Flow final velocity direction at the end of the simulation
 
-### Final Velocity
+### Final Flood Velocity
 
 $\qquad$ FINALVEL.OUT: Flow velocity at the end of the simulation
 
