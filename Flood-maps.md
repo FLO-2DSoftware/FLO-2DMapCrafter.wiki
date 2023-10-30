@@ -42,6 +42,10 @@ $\qquad$ FINALDIR.OUT: Flow final velocity direction at the end of the simulatio
 
 ## Derived
 
+### Depth x Velocity
+
+$\qquad$ VEL_X_DEPTH.OUT: Maximum of velocity times depth for each floodplain element
+
 ## Time
 
 ## Channel
