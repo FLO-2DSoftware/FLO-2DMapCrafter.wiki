@@ -7,8 +7,13 @@ This hazard map is based on the Australian Rainfall & Runoff: A Guide to Flood E
 ### Flood Hazard Map
 
 $\qquad$ H1: Generally safe for vehicles, people and buildings
+
 $\qquad$ H2: Unsafe for small vehicles
+
 $\qquad$ H3: Unsafe for vehicles. children and the elderly
+
 $\qquad$ H4: Unsafe for vehicles and people
+
 $\qquad$ H5: Unsafe for vehicles and people. All buildings vulnerable to structural damage. Some less robust buildings subject to failure
+
 $\qquad$ H6: Unsafe for vehicles and people. All building types considered vulnerable to failure
