@@ -94,6 +94,40 @@ $\qquad$ LEVEEDEFIC.OUT: Levee freeboard deficit
 
 ## Mudflow
 
+### Maximum Mudflow Depth
+
+$\qquad$ DEPFPMAX_MUD.OUT: Floodplain maximum mudflow depth
+
+### Maximum Mudflow Velocity
+
+$\qquad$ VELFP_MUD.OUT: Floodplain maximum mudflow velocity in the reported outflow direction
+
+### Maximum Mudflow Sed. Con.
+
+$\qquad$ CVFPMAX_MUD.OUT: Floodplain mudflow maximum sediment concentration by volume
+
+### Maximum Mudflow Velocity Vectors
+
+$\qquad$ VELFP_MUD.OUT: Maximum floodplain mudflow velocity
+$\qquad$ VELDIREC_MUD.OUT: Mudflow maximum velocity direction
+
+### Final Mudflow Depth
+
+$\qquad$ FINALDEP_MUD.OUT: Final mudflow depths
+
+### Final Mudflow Velocity
+
+$\qquad$ FINALVEL_MUD.OUT: Floodplain final mudflow velocity in the reported outflow direction
+
+### Final Mudflow Sed. Con.
+
+$\qquad$ FINALCVFP_MUD.OUT: Final floodplain mudflow sediment concentration by volume
+
+### Final Mudflow Velocity Vectors
+
+$\qquad$ FINALVEL_MUD.OUT: Final floodplain mudflow velocity
+$\qquad$ FINALDIR_MUD.OUT: Mudflow final velocity direction
+
 ## Sediment
 
 ### Maximum Deposition
