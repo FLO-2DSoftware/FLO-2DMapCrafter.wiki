@@ -18,9 +18,9 @@ $\qquad$ VELFP.OUT
 
 ### Maximum Velocity Vectors
 
-$\qquad$ VELFP.OUT: Maximum floodplain flow velocity
+$\qquad$ VELFP.OUT: Maximum floodplain mudflow velocity
 
-$\qquad$ VELDIREC.OUT: Flow maximum velocity direction
+$\qquad$ VELDIREC.OUT: Mudflow maximum velocity direction
 
 ### Maximum WSE
 
