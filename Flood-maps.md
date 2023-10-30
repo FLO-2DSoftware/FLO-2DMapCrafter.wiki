@@ -4,7 +4,7 @@ Generates detailed flood maps based on single-phase simulation results from FLO-
 
 ### Ground elevation:
 
-$\qquad$ TOPO.DAT - Grid element, x- and y-coordinates, and their elevations_
+$\qquad$ TOPO.DAT - Grid element, x- and y-coordinates, and their elevations
 
 ## Basic
 
