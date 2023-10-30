@@ -62,6 +62,22 @@ $\qquad$ TIMETOPEAK.OUT: The time of occurrence of the maximum depth
 
 ## Channel
 
+### Maximum Channel Depth
+
+$\qquad$ DEPCH.OUT: Maximum channel flow depths
+
+### Maximum Channel Velocity
+
+$\qquad$ VELOC.OUT: Maximum channel flow velocity
+
+### Final Channel Depth
+
+$\qquad$ DEPCHFINAL.OUT: Final channel flow depths
+
+### Final Channel Velocity
+
+$\qquad$ VELCHFINAL.OUT: Final channel flow velocities
+
 ## Structures
 
 ## Hydraulic
