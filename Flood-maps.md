@@ -48,6 +48,18 @@ $\qquad$ VEL_X_DEPTH.OUT: Maximum of velocity times depth for each floodplain el
 
 ## Time
 
+### Time to 1 ft
+
+$\qquad$ TIMEONEFT.OUT: The initial time to one foot of depth
+
+### Time to 2 ft
+
+$\qquad$ TIMETWOFT.OUT: The initial time to two feet of depth
+
+### Time to Max
+
+$\qquad$ TIMETOPEAK.OUT: The time of occurrence of the maximum depth
+
 ## Channel
 
 ## Structures
