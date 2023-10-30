@@ -48,3 +48,46 @@ $\qquad$ FINALVEL.OUT: Flow velocity at the end of the simulation
 
 $\qquad$ FINALDEP_COMBO.OUT: Combined floodplain fluid and mudflow maximum flow depths. Floodplain fluid or mudflow max depth (whichever is greater).
 
+## Derived
+
+### Depth x Velocity
+
+$\qquad$ VEL_X_DEPTH.OUT: Maximum of velocity times depth for each floodplain element
+
+## Time
+
+### Time to 1 ft
+
+$\qquad$ TIMEONEFT.OUT: The initial time to one foot of depth
+
+### Time to 2 ft
+
+$\qquad$ TIMETWOFT.OUT: The initial time to two feet of depth
+
+### Time to Max
+
+$\qquad$ TIMETOPEAK.OUT: The time of occurrence of the maximum depth
+
+## Channel
+
+### Maximum Channel Depth
+
+$\qquad$ DEPCH.OUT: Maximum channel flow depths
+
+### Maximum Channel Velocity
+
+$\qquad$ VELOC.OUT: Maximum channel flow velocity
+
+### Final Channel Depth
+
+$\qquad$ DEPCHFINAL.OUT: Final channel flow depths
+
+### Final Channel Velocity
+
+$\qquad$ VELCHFINAL.OUT: Final channel flow velocities
+
+## Structures
+
+### Levee Deficit
+
+$\qquad$ LEVEEDEFIC.OUT: Levee freeboard deficit
