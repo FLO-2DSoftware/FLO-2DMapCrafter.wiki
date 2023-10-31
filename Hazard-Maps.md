@@ -2,7 +2,7 @@ Develops hydrodynamic risk maps, highlighting areas with elevated risks based on
 
 ## Australian Rainfall & Runoff (ARR)
 
-This hazard map is based on the Australian Rainfall & Runoff: A Guide to Flood Estimation. 
+This hazard map is based on the [Australian Rainfall & Runoff: A Guide to Flood Estimation (2019)](http://book.arr.org.au.s3-website-ap-southeast-2.amazonaws.com/).
 
 ### Flood Hazard Map
 
@@ -18,9 +18,13 @@ $\qquad$ H5: Unsafe for vehicles and people. All buildings vulnerable to structu
 
 $\qquad$ H6: Unsafe for vehicles and people. All building types considered vulnerable to failure
 
+## Swiss
+
+
+
 ## US Bureau of Reclamation
 
-This hazard map is based on the Downstream Hazard Classification Guidelines. 
+This hazard map is based on the [Downstream Hazard Classification Guidelines (1988)](https://mde.maryland.gov/programs/Water/DamSafety/Documents/Dam-Breach-Analysis/USBR-ACER-TM11-Downstream-Hazard-Classification-Guidelines.pdf).
 
 ### Houses Hazard Map
 
