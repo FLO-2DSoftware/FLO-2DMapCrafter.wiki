@@ -20,11 +20,25 @@ $\qquad$ H6: Unsafe for vehicles and people. All building types considered vulne
 
 ## Swiss
 
+These hazard maps are based on [Vademecum: Hazard maps and related instruments (2005)](https://www.shareweb.ch/site/DRR/Documents/Types%20of%20activity/Risk%20Assessments/Vademecum_Hazard%20map_PLANAT_2005.pdf).
 
+### Flood Intensity Map
+
+$\qquad$ HIGH INTENSITY: Depth > 2 m or Depth * Velocity > 2 m²/s
+
+$\qquad$ MODERATE INTENSITY: 0.5 > Depth > 2 m or 0.5 > Depth * Velocity > 2 m²/s
+
+$\qquad$ LOW INTENSITY: Depth < 0.5 m or Depth * Velocity < 0.5 m²/s
+
+### Debris Intensity Map
+
+$\qquad$ HIGH INTENSITY: Depth > 1 m and Velocity > 1 m/s
+
+$\qquad$ MODERATE INTENSITY: Depth < 1 m or Velocity < 1 m/s
 
 ## US Bureau of Reclamation
 
-This hazard map is based on the [Downstream Hazard Classification Guidelines (1988)](https://mde.maryland.gov/programs/Water/DamSafety/Documents/Dam-Breach-Analysis/USBR-ACER-TM11-Downstream-Hazard-Classification-Guidelines.pdf).
+These hazard maps are based on the [Downstream Hazard Classification Guidelines (1988)](https://mde.maryland.gov/programs/Water/DamSafety/Documents/Dam-Breach-Analysis/USBR-ACER-TM11-Downstream-Hazard-Classification-Guidelines.pdf).
 
 ### Houses Hazard Map
 
