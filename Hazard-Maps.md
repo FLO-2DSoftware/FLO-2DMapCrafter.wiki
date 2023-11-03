@@ -19,6 +19,7 @@ $\qquad$ H5: Unsafe for vehicles and people. All buildings vulnerable to structu
 $\qquad$ H6: Unsafe for vehicles and people. All building types considered vulnerable to failure
 
 ## Swiss
+![swiss intesity](https://github.com/FLO-2DSoftware/FLO-2DMapCrafter/assets/20424460/1ab8245a-c761-4d68-8760-d45338a70a3c)
 
 These hazard maps are based on [Vademecum: Hazard maps and related instruments (2005)](https://www.shareweb.ch/site/DRR/Documents/Types%20of%20activity/Risk%20Assessments/Vademecum_Hazard%20map_PLANAT_2005.pdf).
 
