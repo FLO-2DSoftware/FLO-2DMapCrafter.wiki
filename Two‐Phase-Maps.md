@@ -52,7 +52,7 @@ $\qquad$ FINALDEP_COMBO.OUT: Combined floodplain fluid and mudflow maximum flow 
 ***
 ### Depth x Velocity
 
-$\qquad$ VEL_X_DEPTH.OUT: Maximum of velocity times depth for each floodplain element
+$\qquad$ VEL_X_DEPTH.OUT: Maximum of velocity times depth for each floodplain element (ft^2/s or m^2/s).
 
 ## Time
 ***
