@@ -7,7 +7,7 @@ Generates detailed sediment maps based on single-phase simulation results from F
 $\qquad$ TOPO.DAT - Grid element, x- and y-coordinates, and their elevations (ft or m).
 
 ## Basic
-**
+***
 ### Maximum Depth
 
 $\qquad$ DEPTH.OUT: Maximum combined channel/floodplain flow depths (ft or m).
