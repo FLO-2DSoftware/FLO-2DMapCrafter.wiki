@@ -48,11 +48,11 @@ $\qquad$ VEL_X_DEPTH.OUT: Maximum of velocity times depth for each floodplain el
 
 ## Time
 
-### Time to 1 ft
+### Time to 1 ft (0.3 m)
 
 $\qquad$ TIMEONEFT.OUT: The initial time to one foot of depth (hrs).
 
-### Time to 2 ft
+### Time to 2 ft (0.6 m)
 
 $\qquad$ TIMETWOFT.OUT: The initial time to two feet of depth (hrs).
 
@@ -83,6 +83,14 @@ $\qquad$ VELCHFINAL.OUT: Final channel flow velocities (ft/s or m/s).
 ### Levee Deficit
 
 $\qquad$ LEVEEDEFIC.OUT: Levee freeboard deficit
+
+Definition:
+
+* 0, freeboard > 3 ft
+* 1, 2 ft < freeboard < 3 ft
+* 2, 1 ft < freeboard < 2 ft
+* 3, freeboard < 1 ft
+* 4, levee overtopped
 
 ## Hydraulic
 
