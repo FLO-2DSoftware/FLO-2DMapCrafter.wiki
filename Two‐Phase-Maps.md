@@ -4,7 +4,7 @@ Generates flood maps integrating two-phase simulation data, offering a descripti
 
 ### Ground elevation:
 
-$\qquad$ TOPO.DAT - Grid element, x- and y-coordinates, and their elevations
+$\qquad$ TOPO.DAT - Grid element, x- and y-coordinates, and their elevations (ft or m).
 
 ## Basic
 
@@ -92,6 +92,14 @@ $\qquad$ VELCHFINAL.OUT: Final channel flow velocities
 
 $\qquad$ LEVEEDEFIC.OUT: Levee freeboard deficit
 
+Definition:
+
+* 0, freeboard > 3 ft
+* 1, 2 ft < freeboard < 3 ft
+* 2, 1 ft < freeboard < 2 ft
+* 3, freeboard < 1 ft
+* 4, levee overtopped
+
 ## Mudflow
 
 ### Maximum Mudflow Depth
@@ -148,12 +156,12 @@ $\qquad$ SEDFP.OUT: Final bed elevation difference (ft or m)
 
 ### Specific Energy
 
-$\qquad$ SPECENERGY.OUT: Maximum specific energy (ft or m) for a floodplain grid element
+$\qquad$ SPECENERGY.OUT: Maximum specific energy for a floodplain grid element (ft or m). 
 
 ### Static Pressure
 
-$\qquad$ STATICPRESS.OUT: Spatially variable static force per linear foot for each floodplain element
+$\qquad$ STATICPRESS.OUT: Spatially variable static force per linear foot for each floodplain element (lbf/ft or N/m).
 
 ### Impact Force
 
-$\qquad$ IMPACT.OUT: Impact force per linear foot of structure on the floodplain
+$\qquad$ IMPACT.OUT: Impact force per linear foot of structure on the floodplain (lbf/ft or N/m).
