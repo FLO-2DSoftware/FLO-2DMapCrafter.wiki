@@ -10,7 +10,7 @@ $\qquad$ TOPO.DAT - Grid element, x- and y-coordinates, and their elevations (ft
 
 ### Maximum Flood Depth
 
-$\qquad$ DEPTH.OUT: Maximum combined channel/floodplain flow depths
+$\qquad$ DEPTH.OUT: Maximum combined channel/floodplain flow depths (ft or m).
 
 ### Maximum Flood Velocity Vectors
 
@@ -28,11 +28,11 @@ $\qquad$ VELFP.OUT: Maximum floodplain flow velocity
 
 ### Maximum Combined Depth
 
-$\qquad$ DEPTHMAX_2PHASE_COMBINED.OUT: Maximum flow depth of the combined two phase fluid and mudflows depth (added together)
+$\qquad$ DEPTHMAX_2PHASE_COMBINED.OUT: Maximum flow depth of the combined two phase fluid and mudflows depth (added together) (ft or m).
 
 ### Final Flood Depth
 
-$\qquad$ FINALDEP.OUT: Final floodplain flow depths
+$\qquad$ FINALDEP.OUT: Final floodplain flow depths (ft or m).
 
 ### Final Flood Velocity Vectors
 
@@ -46,7 +46,7 @@ $\qquad$ FINALVEL.OUT: Flow velocity at the end of the simulation
 
 ### Final Combined Depth 
 
-$\qquad$ FINALDEP_COMBO.OUT: Combined floodplain fluid and mudflow maximum flow depths. Floodplain fluid or mudflow max depth (whichever is greater).
+$\qquad$ FINALDEP_COMBO.OUT: Combined floodplain fluid and mudflow maximum flow depths. Floodplain fluid or mudflow max depth (whichever is greater) (ft or m).
 
 ## Derived
 
@@ -72,7 +72,7 @@ $\qquad$ TIMETOPEAK.OUT: The time of occurrence of the maximum depth
 
 ### Maximum Channel Depth
 
-$\qquad$ DEPCH.OUT: Maximum channel flow depths
+$\qquad$ DEPCH.OUT: Maximum channel flow depths (ft or m).
 
 ### Maximum Channel Velocity
 
@@ -80,7 +80,7 @@ $\qquad$ VELOC.OUT: Maximum channel flow velocity
 
 ### Final Channel Depth
 
-$\qquad$ DEPCHFINAL.OUT: Final channel flow depths
+$\qquad$ DEPCHFINAL.OUT: Final channel flow depths (ft or m).
 
 ### Final Channel Velocity
 
