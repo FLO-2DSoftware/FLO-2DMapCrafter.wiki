@@ -1,1 +1,3 @@
 FLO-2D MapCrafter is a QGIS plugin designed to transform FLO-2D output files into comprehensive visualizations. It generates flood maps for single-phase simulations, sediment maps, mudflow maps, and two-phase simulation flood maps. Additionally, MapCrafter goes beyond by creating hazard maps, highlighting areas with elevated risks based on FLO-2D simulations, aiding in risk management. The plugin also streamlines the QGIS layout manager process by automatically generating templates for easy customization.
+
+![Home](https://github.com/FLO-2DSoftware/FLO-2DMapCrafter/assets/20424460/ff85ab22-5ec7-4280-9e1e-20c0cd4aff75)
