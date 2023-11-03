@@ -153,3 +153,7 @@ $\qquad$ SPECENERGY.OUT: Maximum specific energy (ft or m) for a floodplain grid
 ### Static Pressure
 
 $\qquad$ STATICPRESS.OUT: Spatially variable static force per linear foot for each floodplain element
+
+### Impact Force
+
+$\qquad$ IMPACT.OUT: Impact force per linear foot of structure on the floodplain
