@@ -61,7 +61,7 @@ $\qquad$ TIMETWOFT.OUT: The initial time to two feet of depth (hrs).
 $\qquad$ TIMETOPEAK.OUT: The time of occurrence of the maximum depth (hrs).
 
 ## Channel
-
+***
 ### Maximum Channel Depth
 
 $\qquad$ DEPCH.OUT: Maximum channel flow depths (ft or m).
