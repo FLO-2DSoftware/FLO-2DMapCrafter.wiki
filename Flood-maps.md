@@ -6,6 +6,8 @@ Generates detailed flood maps based on single-phase simulation results from FLO-
 
 $\qquad$ TOPO.DAT - Grid element, x- and y-coordinates, and their elevations (ft or m).
 
+***
+
 ## Basic
 
 ### Maximum Depth
@@ -40,11 +42,15 @@ $\qquad$ FINALVEL.OUT: Flow velocity at the end of the simulation (ft/s or m/s).
 
 $\qquad$ FINALDIR.OUT: Flow final velocity direction at the end of the simulation
 
+***
+
 ## Derived
 
 ### Depth x Velocity
 
 $\qquad$ VEL_X_DEPTH.OUT: Maximum of velocity times depth for each floodplain element (ft^2/s or m^2/s).
+
+***
 
 ## Time
 
@@ -59,6 +65,8 @@ $\qquad$ TIMETWOFT.OUT: The initial time to two feet of depth (hrs).
 ### Time to Max
 
 $\qquad$ TIMETOPEAK.OUT: The time of occurrence of the maximum depth (hrs).
+
+***
 
 ## Channel
 
@@ -78,6 +86,8 @@ $\qquad$ DEPCHFINAL.OUT: Final channel flow depths (ft or m).
 
 $\qquad$ VELCHFINAL.OUT: Final channel flow velocities (ft/s or m/s).
 
+***
+
 ## Structures
 
 ### Levee Deficit
@@ -91,6 +101,8 @@ Definition:
 * 2, 1 ft < freeboard < 2 ft
 * 3, freeboard < 1 ft
 * 4, levee overtopped
+
+***
 
 ## Hydraulic
 
