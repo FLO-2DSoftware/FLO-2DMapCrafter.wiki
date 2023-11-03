@@ -47,7 +47,7 @@ $\qquad$ FINALDIR.OUT: Flow final velocity direction at the end of the simulatio
 $\qquad$ VEL_X_DEPTH.OUT: Maximum of velocity times depth for each floodplain element (ft^2/s or m^2/s).
 
 ## Time
-
+***
 ### Time to 1 ft (0.3 m)
 
 $\qquad$ TIMEONEFT.OUT: The initial time to one foot of depth (hrs).
