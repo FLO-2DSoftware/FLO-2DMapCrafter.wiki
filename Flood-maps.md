@@ -40,7 +40,7 @@ $\qquad$ FINALVEL.OUT: Flow velocity at the end of the simulation (ft/s or m/s).
 
 $\qquad$ FINALVEL.OUT: Flow velocity at the end of the simulation (ft/s or m/s).
 
-$\qquad$ FINALDIR.OUT: Flow final velocity direction at the end of the simulation
+$\qquad$ FINALDIR.OUT: Flow final velocity direction at the end of the simulation (flow directions 1 - 8).
 
 ***
 
