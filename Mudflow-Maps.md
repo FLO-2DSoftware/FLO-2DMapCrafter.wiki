@@ -4,39 +4,39 @@ Creates maps specifically focused on mudflow simulations, illustrating areas pro
 
 ### Ground elevation:
 
-$\qquad$ TOPO.DAT - Grid element, x- and y-coordinates, and their elevations
+$\qquad$ TOPO.DAT - Grid element, x- and y-coordinates, and their elevations (ft or m).
 
 ## Basic
 
 ### Maximum Depth
 
-$\qquad$ DEPTH.OUT: Maximum combined channel/floodplain flow depths
+$\qquad$ DEPTH.OUT: Maximum combined channel/floodplain flow depths (ft or m).
 
 ### Maximum Velocity
 
-$\qquad$ VELFP.OUT
+$\qquad$ VELFP.OUT: Maximum floodplain flow velocity (ft/s or m/s).
 
 ### Maximum Velocity Vectors
 
-$\qquad$ VELFP.OUT: Maximum floodplain mudflow velocity
+$\qquad$ VELFP.OUT: Maximum floodplain flow velocity (ft/s or m/s).
 
-$\qquad$ VELDIREC.OUT: Mudflow maximum velocity direction
+$\qquad$ VELDIREC.OUT: Flow maximum velocity direction (flow directions 1 - 8).
 
 ### Maximum WSE
 
-$\qquad$ MAXWSELEV.OUT: Maximum water surface elevation of either the floodplain or channel
+$\qquad$ MAXWSELEV.OUT: Maximum water surface elevation of either the floodplain or channel (ft or m).
 
 ### Final Depth
 
-$\qquad$ FINALDEP.OUT: Final floodplain flow depths
+$\qquad$ FINALDEP.OUT: Final floodplain flow depths (ft or m).  Channel not included.
 
 ### Final Velocity
 
-$\qquad$ FINALVEL.OUT: Flow velocity at the end of the simulation
+$\qquad$ FINALVEL.OUT: Flow velocity at the end of the simulation (ft/s or m/s).  Channel not included.
 
 ### Final Velocity Vectors
 
-$\qquad$ FINALVEL.OUT: Flow velocity at the end of the simulation
+$\qquad$ FINALVEL.OUT: Flow velocity at the end of the simulation (ft/s or m/s).
 
 $\qquad$ FINALDIR.OUT: Flow final velocity direction at the end of the simulation
 
@@ -44,49 +44,49 @@ $\qquad$ FINALDIR.OUT: Flow final velocity direction at the end of the simulatio
 
 ### Depth x Velocity
 
-$\qquad$ VEL_X_DEPTH.OUT: Maximum of velocity times depth for each floodplain element
+$\qquad$ VEL_X_DEPTH.OUT: Maximum of velocity times depth for each floodplain element (ft^2/s or m^2/s).
 
 ## Time
 
-### Time to 1 ft
+### Time to 1 ft (0.3 m)
 
-$\qquad$ TIMEONEFT.OUT: The initial time to one foot of depth
+$\qquad$ TIMEONEFT.OUT: The initial time to one foot of depth (hrs).
 
-### Time to 2 ft
+### Time to 2 ft (0.6 m)
 
-$\qquad$ TIMETWOFT.OUT: The initial time to two feet of depth
+$\qquad$ TIMETWOFT.OUT: The initial time to two feet of depth (hrs).
 
 ### Time to Max
 
-$\qquad$ TIMETOPEAK.OUT: The time of occurrence of the maximum depth
+$\qquad$ TIMETOPEAK.OUT: The time of occurrence of the maximum depth (hrs).
 
 ## Channel
 
 ### Maximum Channel Depth
 
-$\qquad$ DEPCH.OUT: Maximum channel flow depths
+$\qquad$ DEPCH.OUT: Maximum channel flow depths (ft or m).
 
 ### Maximum Channel Velocity
 
-$\qquad$ VELOC.OUT: Maximum channel flow velocity
+$\qquad$ VELOC.OUT: Maximum channel flow velocity (ft/s or m/s).
 
 ### Final Channel Depth
 
-$\qquad$ DEPCHFINAL.OUT: Final channel flow depths
+$\qquad$ DEPCHFINAL.OUT: Final channel flow depths (ft or m).
 
 ### Final Channel Velocity
 
-$\qquad$ VELCHFINAL.OUT: Final channel flow velocities
+$\qquad$ VELCHFINAL.OUT: Final channel flow velocities (ft/s or m/s).
 
 ## Mudflow
 
-### Maximum Sediment Con. 
+### Maximum Sediment Concentration 
 
-$\qquad$ CVFPMAX.OUT: Floodplain fluid maximum sediment concentration by volume
+$\qquad$ CVFPMAX.OUT: Floodplain fluid maximum sediment concentration by volume (vsed/vtotal).
 
-### Final Sediment Con.
+### Final Sediment Concentration
 
-$\qquad$ FINALCVFP: Final floodplain mudflow sediment concentration by volume
+$\qquad$ FINALCVFP: Final floodplain mudflow sediment concentration by volume (vsed/vtotal).
 
 ## Structures
 
@@ -94,16 +94,24 @@ $\qquad$ FINALCVFP: Final floodplain mudflow sediment concentration by volume
 
 $\qquad$ LEVEEDEFIC.OUT: Levee freeboard deficit
 
+Definition:
+
+* 0, freeboard > 3 ft
+* 1, 2 ft < freeboard < 3 ft
+* 2, 1 ft < freeboard < 2 ft
+* 3, freeboard < 1 ft
+* 4, levee overtopped
+
 ## Hydraulic
 
 ### Specific Energy
 
-$\qquad$ SPECENERGY.OUT: Maximum specific energy (ft or m) for a floodplain grid element
+$\qquad$ SPECENERGY.OUT: Maximum specific energy for a floodplain grid element (ft or m). 
 
 ### Static Pressure
 
-$\qquad$ STATICPRESS.OUT: Spatially variable static force per linear foot for each floodplain element
+$\qquad$ STATICPRESS.OUT: Spatially variable static force per linear foot for each floodplain element (lbf/ft or N/m).
 
 ### Impact Force
 
-$\qquad$ IMPACT.OUT: Impact force per linear foot of structure on the floodplain
+$\qquad$ IMPACT.OUT: Impact force per linear foot of structure on the floodplain (lbf/ft or N/m).
