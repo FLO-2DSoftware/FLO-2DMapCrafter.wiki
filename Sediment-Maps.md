@@ -79,7 +79,7 @@ $\qquad$ DEPCHFINAL.OUT: Final channel flow depths (ft or m).
 $\qquad$ VELCHFINAL.OUT: Final channel flow velocities (ft/s or m/s).
 
 ## Sediment
-
+***
 ### Maximum Deposition
 
 $\qquad$ SEDFP.OUT: Maximum deposition (ft or m).
