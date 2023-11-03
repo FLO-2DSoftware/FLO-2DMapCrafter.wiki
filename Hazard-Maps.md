@@ -38,6 +38,8 @@ $\qquad$ MODERATE INTENSITY: Depth < 1 m or Velocity < 1 m/s
 
 ## US Bureau of Reclamation
 
+![BOR Hazard Example](https://github.com/FLO-2DSoftware/FLO-2DMapCrafter/assets/20424460/d9f59169-8017-4ca2-96a9-ddb0f1c22841)
+
 These hazard maps are based on the [Downstream Hazard Classification Guidelines (1988)](https://mde.maryland.gov/programs/Water/DamSafety/Documents/Dam-Breach-Analysis/USBR-ACER-TM11-Downstream-Hazard-Classification-Guidelines.pdf).
 
 ### Houses Hazard Map
