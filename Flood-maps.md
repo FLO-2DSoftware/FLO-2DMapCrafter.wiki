@@ -14,7 +14,7 @@ $\qquad$ DEPTH.OUT: Maximum combined channel/floodplain flow depths
 
 ### Maximum Velocity
 
-$\qquad$ VELFP.OUT
+$\qquad$ VELFP.OUT: Maximum floodplain flow velocity
 
 ### Maximum Velocity Vectors
 
@@ -28,7 +28,7 @@ $\qquad$ MAXWSELEV.OUT: Maximum water surface elevation of either the floodplain
 
 ### Final Depth
 
-$\qquad$ FINALDEP.OUT: Final floodplain flow depths
+$\qquad$ FINALDEP.OUT: Final floodplain flow depths.  Channel not included.
 
 ### Final Velocity
 
