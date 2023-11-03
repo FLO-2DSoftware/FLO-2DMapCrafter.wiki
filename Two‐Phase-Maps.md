@@ -14,17 +14,17 @@ $\qquad$ DEPTH.OUT: Maximum combined channel/floodplain flow depths (ft or m).
 
 ### Maximum Flood Velocity Vectors
 
-$\qquad$ VELFP.OUT: Maximum floodplain flow velocity
+$\qquad$ VELFP.OUT: Maximum floodplain flow velocity (ft/s or m/s).
 
-$\qquad$ VELDIREC.OUT: Flow maximum velocity direction
+$\qquad$ VELDIREC.OUT: Flow maximum velocity direction (flow directions 1 - 8).
 
-### Maximum Flood Sed. Con. 
+### Maximum Flood Sediment Concentration 
 
-$\qquad$ CVFPMAX.OUT: Floodplain fluid maximum sediment concentration by volume
+$\qquad$ CVFPMAX.OUT: Floodplain fluid maximum sediment concentration by volume (vsed/vtotal).
 
 ### Maximum Flood Velocity
 
-$\qquad$ VELFP.OUT: Maximum floodplain flow velocity
+$\qquad$ VELFP.OUT: Maximum floodplain flow velocity (ft/s or m/s).
 
 ### Maximum Combined Depth
 
@@ -36,13 +36,13 @@ $\qquad$ FINALDEP.OUT: Final floodplain flow depths (ft or m).
 
 ### Final Flood Velocity Vectors
 
-$\qquad$ FINALVEL.OUT: Flow velocity at the end of the simulation
+$\qquad$ FINALVEL.OUT: Flow velocity at the end of the simulation (ft/s or m/s).
 
-$\qquad$ FINALDIR.OUT: Flow final velocity direction at the end of the simulation
+$\qquad$ FINALDIR.OUT: Flow final velocity direction at the end of the simulation (flow directions 1 - 8).
 
 ### Final Flood Velocity
 
-$\qquad$ FINALVEL.OUT: Flow velocity at the end of the simulation
+$\qquad$ FINALVEL.OUT: Flow velocity at the end of the simulation (ft/s or m/s).
 
 ### Final Combined Depth 
 
@@ -76,7 +76,7 @@ $\qquad$ DEPCH.OUT: Maximum channel flow depths (ft or m).
 
 ### Maximum Channel Velocity
 
-$\qquad$ VELOC.OUT: Maximum channel flow velocity
+$\qquad$ VELOC.OUT: Maximum channel flow velocity (ft/s or m/s).
 
 ### Final Channel Depth
 
@@ -84,7 +84,7 @@ $\qquad$ DEPCHFINAL.OUT: Final channel flow depths (ft or m).
 
 ### Final Channel Velocity
 
-$\qquad$ VELCHFINAL.OUT: Final channel flow velocities
+$\qquad$ VELCHFINAL.OUT: Final channel flow velocities (ft/s or m/s).
 
 ## Structures
 ***
@@ -104,39 +104,39 @@ Definition:
 ***
 ### Maximum Mudflow Depth
 
-$\qquad$ DEPFPMAX_MUD.OUT: Floodplain maximum mudflow depth
+$\qquad$ DEPFPMAX_MUD.OUT: Floodplain maximum mudflow depth (ft or m).
 
 ### Maximum Mudflow Velocity
 
-$\qquad$ VELFP_MUD.OUT: Floodplain maximum mudflow velocity in the reported outflow direction
+$\qquad$ VELFP_MUD.OUT: Floodplain maximum mudflow velocity in the reported outflow direction (ft/s or m/s).
 
 ### Maximum Mudflow Sed. Con.
 
-$\qquad$ CVFPMAX_MUD.OUT: Floodplain mudflow maximum sediment concentration by volume
+$\qquad$ CVFPMAX_MUD.OUT: Floodplain mudflow maximum sediment concentration by volume (vsed/vtotal).
 
 ### Maximum Mudflow Velocity Vectors
 
-$\qquad$ VELFP_MUD.OUT: Maximum floodplain mudflow velocity
+$\qquad$ VELFP_MUD.OUT: Maximum floodplain mudflow velocity (ft/s or m/s).
 
-$\qquad$ VELDIREC_MUD.OUT: Mudflow maximum velocity direction
+$\qquad$ VELDIREC_MUD.OUT: Mudflow maximum velocity direction (flow directions 1 - 8).
 
 ### Final Mudflow Depth
 
-$\qquad$ FINALDEP_MUD.OUT: Final mudflow depths
+$\qquad$ FINALDEP_MUD.OUT: Final mudflow depth (ft or m).
 
 ### Final Mudflow Velocity
 
-$\qquad$ FINALVEL_MUD.OUT: Floodplain final mudflow velocity in the reported outflow direction
+$\qquad$ FINALVEL_MUD.OUT: Floodplain final mudflow velocity in the reported outflow direction (ft/s or m/s).
 
-### Final Mudflow Sed. Con.
+### Final Mudflow Sediment Concentration
 
-$\qquad$ FINALCVFP_MUD.OUT: Final floodplain mudflow sediment concentration by volume
+$\qquad$ FINALCVFP_MUD.OUT: Final floodplain mudflow sediment concentration by volume (vsed/vtotal).
 
 ### Final Mudflow Velocity Vectors
 
-$\qquad$ FINALVEL_MUD.OUT: Final floodplain mudflow velocity
+$\qquad$ FINALVEL_MUD.OUT: Final floodplain mudflow velocity (ft/s or m/s).
 
-$\qquad$ FINALDIR_MUD.OUT: Mudflow final velocity direction
+$\qquad$ FINALDIR_MUD.OUT: Mudflow final velocity direction (flow directions 1 - 8).
 
 ## Sediment
 ***
