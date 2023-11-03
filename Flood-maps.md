@@ -4,39 +4,39 @@ Generates detailed flood maps based on single-phase simulation results from FLO-
 
 ### Ground elevation:
 
-$\qquad$ TOPO.DAT - Grid element, x- and y-coordinates, and their elevations
+$\qquad$ TOPO.DAT - Grid element, x- and y-coordinates, and their elevations (ft or m).
 
 ## Basic
 
 ### Maximum Depth
 
-$\qquad$ DEPTH.OUT: Maximum combined channel/floodplain flow depths
+$\qquad$ DEPTH.OUT: Maximum combined channel/floodplain flow depths (ft or m).
 
 ### Maximum Velocity
 
-$\qquad$ VELFP.OUT: Maximum floodplain flow velocity
+$\qquad$ VELFP.OUT: Maximum floodplain flow velocity (ft/s or m/s).
 
 ### Maximum Velocity Vectors
 
-$\qquad$ VELFP.OUT: Maximum floodplain flow velocity
+$\qquad$ VELFP.OUT: Maximum floodplain flow velocity (ft/s or m/s).
 
-$\qquad$ VELDIREC.OUT: Flow maximum velocity direction
+$\qquad$ VELDIREC.OUT: Flow maximum velocity direction (flow directions 1 - 8).
 
 ### Maximum WSE
 
-$\qquad$ MAXWSELEV.OUT: Maximum water surface elevation of either the floodplain or channel
+$\qquad$ MAXWSELEV.OUT: Maximum water surface elevation of either the floodplain or channel (ft or m).
 
 ### Final Depth
 
-$\qquad$ FINALDEP.OUT: Final floodplain flow depths.  Channel not included.
+$\qquad$ FINALDEP.OUT: Final floodplain flow depths (ft or m).  Channel not included.
 
 ### Final Velocity
 
-$\qquad$ FINALVEL.OUT: Flow velocity at the end of the simulation
+$\qquad$ FINALVEL.OUT: Flow velocity at the end of the simulation (ft/s or m/s).  Channel not included.
 
 ### Final Velocity Vectors
 
-$\qquad$ FINALVEL.OUT: Flow velocity at the end of the simulation
+$\qquad$ FINALVEL.OUT: Flow velocity at the end of the simulation (ft/s or m/s).
 
 $\qquad$ FINALDIR.OUT: Flow final velocity direction at the end of the simulation
 
@@ -44,39 +44,39 @@ $\qquad$ FINALDIR.OUT: Flow final velocity direction at the end of the simulatio
 
 ### Depth x Velocity
 
-$\qquad$ VEL_X_DEPTH.OUT: Maximum of velocity times depth for each floodplain element
+$\qquad$ VEL_X_DEPTH.OUT: Maximum of velocity times depth for each floodplain element (ft^2/s or m^2/s).
 
 ## Time
 
 ### Time to 1 ft
 
-$\qquad$ TIMEONEFT.OUT: The initial time to one foot of depth
+$\qquad$ TIMEONEFT.OUT: The initial time to one foot of depth (hrs).
 
 ### Time to 2 ft
 
-$\qquad$ TIMETWOFT.OUT: The initial time to two feet of depth
+$\qquad$ TIMETWOFT.OUT: The initial time to two feet of depth (hrs).
 
 ### Time to Max
 
-$\qquad$ TIMETOPEAK.OUT: The time of occurrence of the maximum depth
+$\qquad$ TIMETOPEAK.OUT: The time of occurrence of the maximum depth (hrs).
 
 ## Channel
 
 ### Maximum Channel Depth
 
-$\qquad$ DEPCH.OUT: Maximum channel flow depths
+$\qquad$ DEPCH.OUT: Maximum channel flow depths (ft or m).
 
 ### Maximum Channel Velocity
 
-$\qquad$ VELOC.OUT: Maximum channel flow velocity
+$\qquad$ VELOC.OUT: Maximum channel flow velocity (ft/s or m/s).
 
 ### Final Channel Depth
 
-$\qquad$ DEPCHFINAL.OUT: Final channel flow depths
+$\qquad$ DEPCHFINAL.OUT: Final channel flow depths (ft or m).
 
 ### Final Channel Velocity
 
-$\qquad$ VELCHFINAL.OUT: Final channel flow velocities
+$\qquad$ VELCHFINAL.OUT: Final channel flow velocities (ft/s or m/s).
 
 ## Structures
 
