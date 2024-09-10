@@ -4,5 +4,5 @@
 ## [Mudflow Maps](https://github.com/FLO-2DSoftware/FLO-2DMapCrafter/wiki/Mudflow-Maps)
 ## [Two-phase Maps](https://github.com/FLO-2DSoftware/FLO-2DMapCrafter/wiki/Two‐Phase-Maps)
 ## [Hazard Maps](https://github.com/FLO-2DSoftware/FLO-2DMapCrafter/wiki/Hazard-Maps)
-## [Storm Drain Plots}(https://github.com/FLO-2DSoftware/FLO-2DMapCrafter/wiki/Storm-Drain-Plots)
+## [Storm Drain Plots](https://github.com/FLO-2DSoftware/FLO-2DMapCrafter/wiki/Storm-Drain-Plots)
 # [Layouts](https://github.com/FLO-2DSoftware/FLO-2DMapCrafter/wiki/Layouts)
