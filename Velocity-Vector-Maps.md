@@ -4,8 +4,6 @@ These maps use a point feature with a magnitude and direction to show the veloci
 
 ![image](https://github.com/user-attachments/assets/a7085cb6-014b-490b-b603-0f52ce68e09e)
 
-These maps use a point feature with a magnitude and direction to show the velocity and flow direction at the max velocity.  
-
 Sometimes velocities are so small that they do not show up on the map in a manner that is useful for the reviewer.  
 
 Other times the velocities are so long that they make the map look odd.
